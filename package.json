@@ -43,7 +43,7 @@
     "@wagmi/test": "workspace:*",
     "bun": "1.0.1",
     "bun-types": "^1.0.3",
-    "glob": "^10.3.10",
+    "glob": "^15.0.14",
     "happy-dom": "^12.2.1",
     "jsdom": "^20.0.3",
     "knip": "^2.29.0",
